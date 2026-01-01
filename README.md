@@ -1,0 +1,1 @@
+# isaac-mod-mega-satan-after-full-clear
