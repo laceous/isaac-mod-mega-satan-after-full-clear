@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Mega Satan After Full Clear</name>
+    <directory>mega satan after full clear</directory>
+    <id>3637088090</id>
+    <description>Ever gone to the Chest or Dark Room and wanted to fight Mega Satan even though you didn't get the key pieces? This mod provides another option. Once you full clear the floor, head back to the starting room and the Mega Satan door will open.
+
+By default, secret and super secret rooms are required. Ultra secret rooms are not required. If you choose to require ultra secret rooms then there's an option to spawn a crystal key to help you find it. Note that you'll be required to clear any red rooms that are created.
+
+To make things harder, you can also require that the floor be completed without taking any damage.
+
+If you fail, you can use a mod like [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2912638739]Final Floors Forever[/url] to try again.
+
+Mod Config Menu is required to change your settings.</description>
+    <version>1.1</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Floors"/>
+    <tag id="Tweaks"/>
+</metadata>
